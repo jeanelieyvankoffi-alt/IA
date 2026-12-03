@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10152b">
+  <meta name="description" content="IA Hub — Retrouvez vos assistants d'intelligence artificielle préférés au même endroit.">
+  <title>IA Hub — Toutes vos IA, un seul espace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#accueil" aria-label="IA Hub, accueil">
+        <span class="brand-mark"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3.5 36 12.7v14.6L20 36.5 4 27.3V12.7L20 3.5Z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="m12.5 25 7.5-13 7.5 13M15.5 20h9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span>ia<span class="brand-accent">hub</span></span>
+      </a>
+      <div class="side-label">MENU PRINCIPAL</div>
+      <nav class="side-nav" aria-label="Navigation principale">
+        <a class="nav-link active" href="#accueil" data-nav="accueil">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg><span>Accueil</span>
+        </a>
+        <a class="nav-link" href="#catalogue" data-nav="catalogue">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Découvrir les IA</span>
+        </a>
+        <a class="nav-link" href="#favoris" data-nav="favoris">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 8.8c0 5.1-8.8 11-8.8 11s-8.8-5.9-8.8-11A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6Z"/></svg><span>Mes favoris</span>
+        </a>
+      </nav>
+      <div class="side-bottom">
+        <div class="side-tip">
+          <div class="tip-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2Z"/><path d="m19 16 .9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16Z"/></svg></div>
+          <strong>Un monde de possibilités</strong>
+          <p>Choisissez l'assistant adapté à votre prochain projet.</p>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="accueil">
+      <header class="topbar">
+        <button class="icon-button menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <div class="breadcrumb"><span>Votre espace</span><svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg><b>Accueil</b></div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-icon"></span> LE POINT DE RENCONTRE DES IA</div>
+          <h1>Vos idées méritent<br><span class="gradient-text">les meilleures IA.</span></h1>
+          <p class="hero-description">Découvrez les assistants intelligents qui vous aident à apprendre, créer, rechercher et aller plus loin. Tout commence ici.</p>
+          <a class="primary-button" href="#catalogue">Explorer les assistants <span class="button-arrow">↗</span></a>
+          <div class="hero-note"><span class="note-check">✓</span> Accès direct aux plateformes officielles</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-glow"></div><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="orbit-dot dot-a"></div><div class="orbit-dot dot-b"></div><div class="orbit-dot dot-c"></div>
+          <div class="core"><div class="core-inner">✳</div></div>
+        </div>
+      </section>
+
+      <section class="stats-row" aria-label="À propos du catalogue">
+        <div><strong id="totalCount">8</strong><span>assistants sélectionnés</span></div>
+        <div><strong>01</strong><span>espace pour les retrouver</span></div>
+        <div><strong>∞</strong><span>idées à explorer</span></div>
+      </section>
+
+      <section class="catalog-section" id="catalogue">
+        <div class="section-heading">
+          <div><div class="eyebrow dark-eyebrow">VOTRE BOÎTE À OUTILS</div><h2>Trouvez votre prochaine IA</h2><p>Un catalogue clair, des accès directs, à vous de jouer.</p></div>
+          <label class="search-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="searchInput" type="search" placeholder="Rechercher une IA..." aria-label="Rechercher une IA"><kbd>/</kbd></label>
+        </div>
+        <div class="filter-row" role="group" aria-label="Filtrer les assistants">
+          <button class="filter-chip selected" data-filter="all">Tout voir <span id="allCount">8</span></button>
+          <button class="filter-chip" data-filter="conversation">Conversation</button>
+          <button class="filter-chip" data-filter="recherche">Recherche</button>
+          <button class="filter-chip" data-filter="creation">Création</button>
+          <button class="filter-chip" data-filter="productivite">Productivité</button>
+        </div>
+        <div class="ai-grid" id="aiGrid"></div>
+        <div class="empty-state" id="emptyState" hidden><div class="empty-icon"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></div><h3>Aucun assistant trouvé</h3><p>Essayez un autre nom ou une autre catégorie.</p><button class="text-button" id="resetSearch">Réinitialiser la recherche</button></div>
+      </section>
+
+      <section class="favorites-section" id="favoris">
+        <div class="favorites-banner">
+          <div class="favorite-symbol"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.1-8.8 11-8.8 11s-8.8-5.9-8.8-11A4.8 4.8 0 0 1 12 6.2a4.8 4.8 0 0 1 8.8 2.6Z"/></svg></div>
+          <div><h3>Vos assistants préférés, toujours à portée de main</h3><p>Ajoutez une IA à vos favoris avec le cœur sur sa carte.</p></div>
+          <a href="#catalogue" id="showFavorites">Voir mes favoris <span>→</span></a>
+        </div>
+      </section>
+      <footer class="footer"><a class="footer-brand" href="#accueil">ia<span>hub</span></a><span>Un accès simple aux outils d'intelligence artificielle.</span><span>© <span id="year"></span> IA Hub</span></footer>
+    </main>
+  </div>
+  <div class="mobile-overlay" id="overlay"></div>
+  <script src="script.js"></script>
+</body>
+</html>
