@@ -11,7 +11,24 @@ const assistants = [
 const grid=document.getElementById("aiGrid"),searchInput=document.getElementById("searchInput"),emptyState=document.getElementById("emptyState"),filterButtons=[...document.querySelectorAll(".filter-chip")];
 let activeFilter="all",favorites=[];
 try{favorites=JSON.parse(localStorage.getItem("iahub-favorites")||"[]")}catch{favorites=[]}
-function logoUrl(item){return `https://cdn.simpleicons.org/${item.logo}/${item.color}`}
+function logoUrl(item) {
+    const logos = {
+        chatgpt: "openai",
+        gemini: "googlegemini",
+        claude: "anthropic",
+        copilot: "microsoftcopilot",
+        perplexity: "perplexity",
+        deepseek: "deepseek",
+        mistral: "mistralai",
+        grok: "grok"
+    };
+
+    const logo = logos[item.id];
+
+    if (!logo) return "";
+
+    return `https://cdn.simpleicons.org/${logo}/${item.color}`;
+}
 function renderCards(){
  const query=searchInput.value.trim().toLocaleLowerCase("fr");
  const list=assistants.filter(item=>(activeFilter==="all"||(activeFilter==="favoris"?favorites.includes(item.id):item.category===activeFilter))&&`${item.name} ${item.description} ${item.label}`.toLocaleLowerCase("fr").includes(query));
