@@ -3,3 +3,19 @@
 @media(max-width:900px){.sidebar{transform:translateX(-100%);transition:transform .25s}.sidebar.open{transform:translateX(0)}.mobile-overlay.show{display:block;position:fixed;inset:0;background:#0c1024a8;z-index:15}.main-content{margin-left:0;padding:0 28px}.menu-toggle{display:grid;border:0;background:#fff;border-radius:9px;width:36px;height:36px;color:#313950;cursor:pointer}.menu-toggle svg{width:19px}.topbar{justify-content:flex-start;gap:15px}.top-actions{margin-left:auto}.hero-art{opacity:.62;right:-6%}.hero-copy{max-width:480px}.hero{padding-left:35px}.ai-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.main-content{padding:0 17px}.topbar{height:67px}.status-text{display:none}.hero{margin-top:18px;min-height:390px;padding:30px 23px;align-items:flex-start}.hero-copy{max-width:100%}.hero h1{font-size:37px;margin-top:17px}.hero-description{font-size:12px;max-width:330px}.hero-art{width:100%;height:185px;top:auto;bottom:-20px;right:0;opacity:.42;transform:scale(.78);transform-origin:center bottom}.float-chat{left:8%;top:0}.float-gem{right:5%;top:12%}.float-claude{bottom:0;left:24%}.stats-row{margin:20px 0 32px;justify-content:space-between}.stats-row>div{padding:0 12px}.stats-row>div:first-child{padding-left:0}.stats-row strong{font-size:18px}.stats-row span{font-size:8px;max-width:90px;line-height:1.4}.section-heading{display:block}.section-heading h2{font-size:23px}.search-wrap{width:100%;margin-top:18px}.filter-row{gap:6px;margin:18px 0 14px}.filter-chip{padding:8px 10px;font-size:10px}.ai-grid{grid-template-columns:1fr;gap:10px}.ai-card{min-height:165px;padding:15px}.ai-card p{min-height:0}.favorites-banner{align-items:flex-start;flex-wrap:wrap;padding:16px}.favorites-banner>div:nth-child(2){flex:1;min-width:180px}.favorites-banner>a{margin-left:59px}.footer{flex-wrap:wrap;gap:9px}.footer>span:nth-child(2){order:3;width:100%}.footer>span:last-child{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+/* Logos des plateformes IA */
+.ai-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  overflow: hidden;
+}
+
+.ai-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
